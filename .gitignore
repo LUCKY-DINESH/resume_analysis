@@ -1,0 +1,27 @@
+# Environments
+myenv/
+env/
+venv/
+.env
+
+# Cache directories
+__pycache__/
+*.py[cod]
+*$py.class
+.hf_cache/
+.pytest_cache/
+.cache/
+
+# Generated audio files
+*.mp3
+answer.mp3
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS generated files
+.DS_Store
+Thumbs.db
